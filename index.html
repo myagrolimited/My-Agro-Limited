@@ -122,7 +122,6 @@ nav a:hover{background:var(--g100);color:var(--g700)}
 .about-grid{display:grid;gap:34px;grid-template-columns:1.15fr .85fr;align-items:start}
 @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
 .story p{margin-bottom:14px;color:#2c3a2f;line-height:1.85}
-.story p:last-child{font-weight:800;color:var(--pink);font-size:1.15rem;border-left:4px solid var(--pink);padding-left:12px;margin-top:18px}
 .values{background:linear-gradient(135deg,var(--g100),#fff);border:1px solid var(--border);border-radius:20px;padding:26px}
 .values h3{color:var(--g800);margin-bottom:10px}
 .values li{margin-left:20px;margin-bottom:8px}
@@ -290,8 +289,31 @@ footer{background:var(--g900);color:#cfe3d4;padding:38px 0 30px;font-size:.93rem
 .news-card h3{color:var(--cc);font-weight:800;font-size:1.3rem;margin-bottom:8px}
 .news-card p{color:#33433a;line-height:1.75}
 header .logo{gap:8px}
-header .logo span{font-size:1.2rem;line-height:1.7;overflow:visible;text-overflow:clip}
-@media(max-width:380px){header .logo span{font-size:1.1rem}header .logo img{width:42px;height:42px}}
+header .logo span{font-size:1.75rem;font-weight:800;line-height:1.15;white-space:normal;overflow:visible;text-overflow:clip}
+header .logo img{width:52px;height:52px}
+@media(max-width:560px){header .logo span{font-size:1.5rem}}
+@media(max-width:380px){header .logo span{font-size:1.38rem}header .logo img{width:44px;height:44px}}
+.foot-links a{font-size:.82rem;font-weight:400}
+header .logo{flex:1 1 0;min-width:0}
+header .logo span{flex:1;min-width:0;white-space:nowrap;overflow:visible;line-height:1.7;font-size:clamp(.9rem,5.2vw,1.75rem)}
+.nav-right{flex:none}
+@media(max-width:400px){header .logo{gap:6px}header .logo img{width:38px;height:38px}.nav{gap:8px}.nav-right{gap:4px}}
+.foot .logo{align-items:center;gap:10px;font-size:1.3rem}
+.foot .logo img{width:40px;height:40px;padding:5px}
+.foot .logo span{overflow:visible;line-height:1.8;padding:2px 0}
+.fb-link{display:flex;align-items:center;gap:12px;width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:14px}
+.fb-link:hover{background:#eef4ff;border-color:#1877f2}
+.fb-link svg{width:38px;height:38px;flex:none}
+.fb-link b{display:block;color:var(--g800);line-height:1.5}
+.fb-link small{display:block;color:var(--muted);line-height:1.5}
+.socials{margin:0 0 14px}
+.fb-link{width:auto;display:inline-flex;gap:8px;padding:7px 14px;border-radius:999px}
+.fb-link svg{width:24px;height:24px}
+.fb-link b{font-size:.9rem}
+.contact-grid .btn-wa{display:flex;width:max-content;max-width:100%}
+.q-pill{font-size:.88rem;padding:6px 14px}
+.hero .actions .btn{font-size:.88rem;padding:8px 18px}
+@media(max-width:560px){.q-pill{font-size:.84rem;padding:6px 6px}.hero .actions .btn{font-size:.84rem;padding:7px 14px}}
 </style>
 </head>
 <body>
@@ -364,7 +386,7 @@ header .logo span{font-size:1.2rem;line-height:1.7;overflow:visible;text-overflo
         <h3 data-bn="আমাদের মূল্যবোধ" data-en="Our Values">আমাদের মূল্যবোধ</h3>
         <ul>
           <li data-bn="কৃষকের প্রতি দায়িত্বশীলতা" data-en="Responsibility towards farmers">কৃষকের প্রতি দায়িত্বশীলতা</li>
-          <li data-bn="নিরাপদ ও দায়িত্বশীল কৃষি পণ্য বিপণন" data-en="Safe and responsible marketing of agricultural products">নিরাপদ ও দায়িত্বশীল কৃষি পণ্য বিপণন</li>
+          <li data-bn="নিরাপদ ও মানসম্মত কৃষি পণ্য উৎপাদন" data-en="Producing safe, quality agricultural products">নিরাপদ ও মানসম্মত কৃষি পণ্য উৎপাদন</li>
           <li data-bn="স্বচ্ছতা ও বিশ্বাসযোগ্যতা" data-en="Transparency and trust">স্বচ্ছতা ও বিশ্বাসযোগ্যতা</li>
         </ul>
       </div>
@@ -519,8 +541,8 @@ header .logo span{font-size:1.2rem;line-height:1.7;overflow:visible;text-overflo
       <div class="card">
         <div class="info-row"><span class="ic">📍</span><div><b data-bn="কর্পোরেট অফিস" data-en="Corporate Office">কর্পোরেট অফিস</b><span data-cfg="address"></span></div></div>
         <div class="info-row"><span class="ic">✉️</span><div><b data-bn="ইমেইল" data-en="Email">ইমেইল</b><a data-link="mail"><span data-cfg="email"></span></a></div></div>
-        <a class="btn btn-wa" data-wa="general" target="_blank" rel="noopener" data-bn="WhatsApp-এ মেসেজ করুন" data-en="Message on WhatsApp"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16.04 3C8.84 3 3 8.8 3 15.96c0 2.28.6 4.5 1.74 6.46L3 29l6.76-1.72a13.1 13.1 0 0 0 6.28 1.6C23.2 28.88 29 23.1 29 15.96 29 8.8 23.24 3 16.04 3zm0 23.62c-1.96 0-3.88-.52-5.56-1.5l-.4-.24-4.02 1.02 1.08-3.9-.26-.4a10.6 10.6 0 0 1-1.62-5.64c0-5.86 4.82-10.62 10.78-10.62 5.94 0 10.78 4.76 10.78 10.62 0 5.86-4.84 10.66-10.78 10.66zm5.92-7.94c-.32-.16-1.92-.94-2.22-1.04-.3-.12-.52-.16-.74.16-.22.32-.84 1.04-1.02 1.26-.2.2-.38.24-.7.08-1.92-.96-3.18-1.72-4.44-3.9-.34-.58.34-.54.96-1.8.1-.22.06-.4-.02-.56-.08-.16-.74-1.78-1-2.44-.26-.64-.54-.54-.74-.56h-.62c-.22 0-.56.08-.86.4-.3.32-1.12 1.1-1.12 2.68s1.14 3.1 1.3 3.32c.16.2 2.24 3.42 5.42 4.8 2 .86 2.78.94 3.78.8.62-.1 1.92-.78 2.18-1.54.28-.76.28-1.4.2-1.54-.08-.14-.3-.22-.62-.38z"/></svg><span data-bn="WhatsApp-এ মেসেজ করুন" data-en="Message on WhatsApp">WhatsApp-এ মেসেজ করুন</span></a>
         <div class="socials" id="socials"></div>
+        <a class="btn btn-wa" data-wa="general" target="_blank" rel="noopener" data-bn="WhatsApp-এ মেসেজ করুন" data-en="Message on WhatsApp"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16.04 3C8.84 3 3 8.8 3 15.96c0 2.28.6 4.5 1.74 6.46L3 29l6.76-1.72a13.1 13.1 0 0 0 6.28 1.6C23.2 28.88 29 23.1 29 15.96 29 8.8 23.24 3 16.04 3zm0 23.62c-1.96 0-3.88-.52-5.56-1.5l-.4-.24-4.02 1.02 1.08-3.9-.26-.4a10.6 10.6 0 0 1-1.62-5.64c0-5.86 4.82-10.62 10.78-10.62 5.94 0 10.78 4.76 10.78 10.62 0 5.86-4.84 10.66-10.78 10.66zm5.92-7.94c-.32-.16-1.92-.94-2.22-1.04-.3-.12-.52-.16-.74.16-.22.32-.84 1.04-1.02 1.26-.2.2-.38.24-.7.08-1.92-.96-3.18-1.72-4.44-3.9-.34-.58.34-.54.96-1.8.1-.22.06-.4-.02-.56-.08-.16-.74-1.78-1-2.44-.26-.64-.54-.54-.74-.56h-.62c-.22 0-.56.08-.86.4-.3.32-1.12 1.1-1.12 2.68s1.14 3.1 1.3 3.32c.16.2 2.24 3.42 5.42 4.8 2 .86 2.78.94 3.78.8.62-.1 1.92-.78 2.18-1.54.28-.76.28-1.4.2-1.54-.08-.14-.3-.22-.62-.38z"/></svg><span data-bn="WhatsApp-এ মেসেজ করুন" data-en="Message on WhatsApp">WhatsApp-এ মেসেজ করুন</span></a>
       </div>
     </div>
   </div>
@@ -574,21 +596,17 @@ const CONFIG = {
   addressEn: '15, D/2 A, Mirbagh, Ramna, Dhaka-1207',
 
   mapQuery: '',        // অফিসের ঠিকানা লিখুন, যেমন: 'Gulshan 1, Dhaka, Bangladesh'। ফাঁকা থাকলে মানচিত্র দেখাবে না
-  facebook: '',        // ফেসবুক পেজের পুরো লিংক, যেমন: 'https://www.facebook.com/পেজের-নাম'। না থাকলে ফাঁকা রাখুন
+  facebook: 'https://www.facebook.com/profile.php?id=61556661673340',        // ফেসবুক পেজের পুরো লিংক, যেমন: 'https://www.facebook.com/পেজের-নাম'। না থাকলে ফাঁকা রাখুন
 
   storyBn: [
-    'ভোরের আলো ফোটার আগেই একজন কৃষক মাঠে নামেন। কাদামাখা পায়ে তিনি শুধু ধান বোনেন না, বোনেন সন্তানের পড়ার খরচ, মায়ের ওষুধ আর ঘরের হাসি।',
-    'তারপর একদিন সবুজ পাতায় পোকা লাগে। সেই রাতে তাঁর চোখে আর ঘুম আসে না।',
-    'সেই নির্ঘুম রাতের পাশে দাঁড়াতেই ২০২৪ সালে মাই এগ্রো লিমিটেডের পথচলা শুরু। আমরা চাই, কোনো কৃষক যেন তাঁর স্বপ্ন নিয়ে একা না থাকেন।',
-    'কারণ তাঁর মাঠ হাসলে, হাসে একটি পরিবার, হাসে বাংলাদেশ।',
-    'কৃষকের পাশে, প্রতিটি মৌসুমে।'
+    'মাই এগ্রো লিমিটেড ২০২৪ সালে প্রতিষ্ঠিত একটি কৃষিভিত্তিক প্রতিষ্ঠান। ধান, সবজি, ফলসহ সব ধরনের ফসলের জন্য আমরা কৃষি পণ্য উৎপাদন করি।',
+    'পোকামাকড়, রোগবালাই ও আগাছা থেকে ফসল রক্ষা এবং ফসলের ভালো পরিচর্যায় কৃষকের পাশে থাকাই আমাদের কাজ।',
+    'আমাদের লক্ষ্য কৃষকের হাতে নিরাপদ ও মানসম্মত পণ্য পৌঁছে দেওয়া এবং সঠিক তথ্য দিয়ে সহায়তা করা। কৃষক ও ডিলারের আস্থাই আমাদের পথচলার ভিত্তি।'
   ],
   storyEn: [
-    'Before the first light of dawn, a farmer steps into his field. With muddy feet he sows more than rice: he sows his child’s school fees, his mother’s medicine and the laughter of his home.',
-    'Then one day pests reach the green leaves. That night, sleep does not come.',
-    'My Agro Limited began in 2024 to stand beside him through that sleepless night. We want no farmer to be alone with his dream.',
-    'Because when his field smiles, a family smiles, and Bangladesh smiles.',
-    'By the farmer’s side, every season.'
+    'My Agro Limited is an agriculture-based company established in 2024. We produce agricultural products for all kinds of crops, including rice, vegetables and fruit.',
+    'Our work is to stand beside farmers in protecting crops from pests, diseases and weeds, and in caring for them well.',
+    'Our goal is to deliver safe, quality products to farmers and support them with the right information. The trust of farmers and dealers is the foundation of our journey.'
   ]
 };
 
@@ -724,7 +742,7 @@ const L = {
       fName:'আপনার নাম', fPhone:'মোবাইল নম্বর', fProduct:'পণ্য', fUpazila:'উপজেলা', chooseDistrict:'— জেলা নির্বাচন করুন —', chooseUpazila:'— উপজেলা নির্বাচন করুন —', typeToSearch:'লিখে খুঁজুন', noMatch:'কিছু পাওয়া যায়নি', u:'উপজেলা', fSize:'সাইজ', chooseSize:'— সাইজ নির্বাচন করুন —', sz:'সাইজ', fQty:'পরিমাণ (যেমন: ২ কার্টন)', fDistrict:'জেলা', fAddress:'ঠিকানা ও মন্তব্য',
       chooseProduct:'— পণ্য নির্বাচন করুন —', other:'অন্যান্য / জানতে চাই', send:'WhatsApp-এ অর্ডারের অনুরোধ পাঠান', opened:'অনুরোধ তৈরি হয়েছে। WhatsApp নিজে না খুললে নিচের লিংকে চাপুন। WhatsApp-এ গিয়ে Send চাপলে তবেই অনুরোধ আমাদের কাছে যাবে।', openLink:'WhatsApp খুলুন', copy:'লেখাটি কপি করুন', copied:'কপি হয়েছে ✓',
       needName:'অনুগ্রহ করে নাম ও মোবাইল নম্বর দিন।', noWa:'WhatsApp নম্বর এখনো যোগ করা হয়নি। সাইটের CONFIG অংশে whatsapp নম্বর বসান।',
-      fb:'ফেসবুক পেজ',
+      fb:'অফিসিয়াল ফেসবুক পেজ',
       waGeneral:'আসসালামু আলাইকুম, আমি মাই এগ্রো লিমিটেডের পণ্য সম্পর্কে জানতে চাই।',
       waCrop:'আসসালামু আলাইকুম, আমার ফসলে একটি সমস্যা দেখা দিয়েছে। আক্রান্ত অংশের ছবি পাঠাচ্ছি। ফসলের নাম: \nএলাকা: ',
       orderHead:'অর্ডারের অনুরোধ — মাই এগ্রো লিমিটেড', n:'নাম', ph:'মোবাইল', pr:'পণ্য', q:'পরিমাণ', d:'জেলা', a:'ঠিকানা/মন্তব্য'},
@@ -735,7 +753,7 @@ const L = {
       fName:'Your name', fPhone:'Mobile number', fProduct:'Product', fUpazila:'Upazila', chooseDistrict:'— Select a district —', chooseUpazila:'— Select an upazila —', typeToSearch:'Type to search', noMatch:'No match found', u:'Upazila', fSize:'Size', chooseSize:'— Select a size —', sz:'Size', fQty:'Quantity (e.g. 2 cartons)', fDistrict:'District', fAddress:'Address and comments',
       chooseProduct:'— Select a product —', other:'Other / I want to know more', send:'Send Order Request on WhatsApp', opened:'Your request is ready. If WhatsApp did not open by itself, tap a link below. The request reaches us only after you press Send in WhatsApp.', openLink:'Open WhatsApp', copy:'Copy the message', copied:'Copied ✓',
       needName:'Please enter your name and mobile number.', noWa:'The WhatsApp number has not been added yet. Put it in the CONFIG section of the site.',
-      fb:'Facebook Page',
+      fb:'Official Facebook Page',
       waGeneral:'Hello, I would like to know about the products of My Agro Limited.',
       waCrop:'Hello, my crop has a problem. I am sending photos of the affected part. Crop name: \nArea: ',
       orderHead:'Order Request — My Agro Limited', n:'Name', ph:'Mobile', pr:'Product', q:'Quantity', d:'District', a:'Address/Comments'}
@@ -933,7 +951,7 @@ function renderSizes(){
 function renderContactExtras(){
   const t = L[lang];
   $('#socials').innerHTML = CONFIG.facebook
-    ? '<a class="btn btn-outline btn-sm" target="_blank" rel="noopener" href="' + esc(CONFIG.facebook) + '">' + t.fb + '</a>' : '';
+    ? '<a class="fb-link" target="_blank" rel="noopener" href="' + esc(CONFIG.facebook) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path fill="#fff" d="M13.4 24v-8.6h2.9l.45-3.4H13.4V9.9c0-1 .3-1.65 1.7-1.65h1.8V5.2c-.3-.05-1.4-.15-2.65-.15-2.6 0-4.35 1.6-4.35 4.5V12H7v3.4h2.9V24z"/></svg><span><b>' + t.fb + '</b></span></a>' : '';
 }
 function applyConfig(){
   $$('[data-cfg]').forEach(el => {
@@ -1030,6 +1048,16 @@ function renderHero(){
   let saved = 'bn';
   try { saved = localStorage.getItem('lang') || 'bn'; } catch(e) {}
   setLang(saved === 'en' ? 'en' : 'bn');
+})();
+</script>
+<script>
+/* হেডারের নাম সব স্ক্রিনে ১ লাইনে রাখে */
+(function(){
+  var el=document.querySelector('header .logo span');
+  function fit(){el.style.fontSize='';var f=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>el.clientWidth&&f>10){f-=.5;el.style.fontSize=f+'px';}}
+  fit();addEventListener('resize',fit);addEventListener('load',fit);
+  if(document.fonts)document.fonts.ready.then(fit);
+  new MutationObserver(fit).observe(el,{childList:true});
 })();
 </script>
 </body>
